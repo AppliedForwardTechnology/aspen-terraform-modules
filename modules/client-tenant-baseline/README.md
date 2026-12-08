@@ -53,7 +53,7 @@ The [`github-oidc-deployer`](../github-oidc-deployer/README.md) module grants th
 
 ```hcl
 module "baseline" {
-  source = "git::https://github.com/AspenHoldingsLLC/aspen-terraform-modules.git//modules/client-tenant-baseline?ref=v0.1.0"
+  source = "git::https://github.com/AppliedForwardTechnology/aspen-terraform-modules.git//modules/client-tenant-baseline?ref=v0.1.0"
 
   home_tenant_id = local.operator_home_tenant_id
 }

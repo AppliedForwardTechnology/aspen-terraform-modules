@@ -31,7 +31,7 @@ has. So a landing zone can apply it before it has a deployer service principal.
 
 ```hcl
 module "admins" {
-  source = "git::https://github.com/AspenHoldingsLLC/aspen-terraform-modules.git//modules/client-tenant-admins?ref=v0.1.0"
+  source = "git::https://github.com/AppliedForwardTechnology/aspen-terraform-modules.git//modules/client-tenant-admins?ref=v0.1.0"
 
   admin_group_name            = "grp-<client>-admins"
   admin_object_ids            = [local.operator_object_id]
