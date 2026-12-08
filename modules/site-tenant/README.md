@@ -29,7 +29,7 @@ Names below use the key `abc` in region `eus2`.
 
 ```hcl
 module "site" {
-  source = "git::https://github.com/AspenHoldingsLLC/aspen-terraform-modules.git//modules/site-tenant?ref=v0.2.0"
+  source = "git::https://github.com/AppliedForwardTechnology/aspen-terraform-modules.git//modules/site-tenant?ref=v0.2.0"
 
   key         = "abc"
   location    = "eastus2"

@@ -39,7 +39,7 @@ after changing its `backend.tf`.
 
 ```hcl
 module "state" {
-  source = "git::https://github.com/AspenHoldingsLLC/aspen-terraform-modules.git//modules/state-backend?ref=v0.1.0"
+  source = "git::https://github.com/AppliedForwardTechnology/aspen-terraform-modules.git//modules/state-backend?ref=v0.1.0"
 
   resource_group_name  = "rgp-terraform-eus2"
   location             = "eastus2"

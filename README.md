@@ -27,7 +27,7 @@ uses after it leaves Aspen.
 
 ```hcl
 module "deployer" {
-  source = "git::https://github.com/AspenHoldingsLLC/aspen-terraform-modules.git//modules/github-oidc-deployer?ref=v0.1.0"
+  source = "git::https://github.com/AppliedForwardTechnology/aspen-terraform-modules.git//modules/github-oidc-deployer?ref=v0.1.0"
   # ...
 }
 ```
